@@ -1,0 +1,212 @@
+{
+  "lots": [
+    {
+      "id": "K1",
+      "member": "farm-a",
+      "harvest": "Q3",
+      "stock": 48000,
+      "premium_rate": 320
+    },
+    {
+      "id": "K2",
+      "member": "farm-b",
+      "harvest": "Q3",
+      "stock": 34000,
+      "premium_rate": 340
+    },
+    {
+      "id": "K3",
+      "member": "farm-a",
+      "harvest": "Q4",
+      "stock": 47000,
+      "premium_rate": 280
+    },
+    {
+      "id": "K4",
+      "member": "farm-c",
+      "harvest": "Q3",
+      "stock": 56000,
+      "premium_rate": 300
+    }
+  ],
+  "rounds": [
+    {
+      "id": "R1",
+      "minimum_score": 83,
+      "independent": 2,
+      "exclusive": true
+    },
+    {
+      "id": "R2",
+      "minimum_score": 86,
+      "independent": 2,
+      "exclusive": true
+    }
+  ],
+  "samples": [
+    {
+      "id": "S1",
+      "blind": "t029",
+      "lot": "K1",
+      "round": "R1",
+      "grams": 90,
+      "reuses": null
+    },
+    {
+      "id": "S2",
+      "blind": "t043",
+      "lot": "K2",
+      "round": "R1",
+      "grams": 95,
+      "reuses": null
+    },
+    {
+      "id": "S3",
+      "blind": "h101",
+      "lot": "K1",
+      "round": "R2",
+      "grams": 90,
+      "reuses": "S1"
+    },
+    {
+      "id": "S4",
+      "blind": "t115",
+      "lot": "K4",
+      "round": "R1",
+      "grams": 95,
+      "reuses": null
+    }
+  ],
+  "scores": [
+    {
+      "id": "A1",
+      "sample": "S1",
+      "panelist": "x",
+      "score": 88,
+      "learned_identity": false
+    },
+    {
+      "id": "A2",
+      "sample": "S1",
+      "panelist": "y",
+      "score": 85,
+      "learned_identity": false
+    },
+    {
+      "id": "A3",
+      "sample": "S2",
+      "panelist": "x",
+      "score": 87,
+      "learned_identity": false
+    },
+    {
+      "id": "A4",
+      "sample": "S2",
+      "panelist": "z",
+      "score": 92,
+      "learned_identity": true
+    },
+    {
+      "id": "A5",
+      "sample": "S3",
+      "panelist": "x",
+      "score": 93,
+      "learned_identity": false
+    },
+    {
+      "id": "A6",
+      "sample": "S3",
+      "panelist": "y",
+      "score": 87,
+      "learned_identity": false
+    },
+    {
+      "id": "A7",
+      "sample": "S4",
+      "panelist": "x",
+      "score": 90,
+      "learned_identity": false
+    },
+    {
+      "id": "A8",
+      "sample": "S4",
+      "panelist": "y",
+      "score": 91,
+      "learned_identity": false
+    }
+  ],
+  "loads": [
+    {
+      "id": "LD1",
+      "label": "mark-a",
+      "buyer": "cafe-a",
+      "contributions": {
+        "K1": 16000,
+        "K2": 8000
+      },
+      "state": "shipped"
+    },
+    {
+      "id": "LD2",
+      "label": "mark-b",
+      "buyer": "cafe-b",
+      "contributions": {
+        "K1": 8000
+      },
+      "state": "sold"
+    },
+    {
+      "id": "LD3",
+      "label": "mark-c",
+      "buyer": "cafe-c",
+      "contributions": {
+        "K4": 11000
+      },
+      "state": "received"
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "type": "wrong_alias",
+      "sample": "S2",
+      "actual": "K3",
+      "day": 3
+    },
+    {
+      "id": "E2",
+      "type": "label_claim",
+      "load": "LD1",
+      "label": "mark-b",
+      "grams": 1200,
+      "day": 5
+    },
+    {
+      "id": "E3",
+      "type": "label_claim",
+      "load": "LD3",
+      "label": "mark-c",
+      "grams": 400,
+      "day": 5
+    }
+  ],
+  "funds": [
+    {
+      "id": "F1",
+      "members": [
+        "farm-a",
+        "farm-b"
+      ],
+      "brand_cover": true,
+      "limit": 180000
+    },
+    {
+      "id": "F2",
+      "members": [
+        "farm-c"
+      ],
+      "brand_cover": false,
+      "limit": 70000
+    }
+  ]
+}
