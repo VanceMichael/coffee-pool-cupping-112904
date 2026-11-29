@@ -302,5 +302,31 @@
       "payment_code": "BANK-P2",
       "day": 2
     }
+  ],
+  "issued_marks": [
+    {
+      "id": "ID1",
+      "application": "AP1",
+      "mark": "mark-a",
+      "issued_day": 2,
+      "holder": "joint-brand",
+      "status": "issued"
+    },
+    {
+      "id": "ID2",
+      "application": "AP2",
+      "mark": "mark-b",
+      "issued_day": null,
+      "holder": "joint-brand",
+      "status": "pending"
+    },
+    {
+      "id": "ID3",
+      "application": "AP3",
+      "mark": "mark-c",
+      "issued_day": 2,
+      "holder": "joint-brand",
+      "status": "issued"
+    }
   ]
 }
