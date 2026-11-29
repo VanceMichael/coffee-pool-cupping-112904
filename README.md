@@ -13,3 +13,5 @@
 - `funds` 包含 `id`, `members`, `brand_cover`, `limit`。
 
 使用 Node.js 22.23.4。`npm run records` 查看资料类别和数量，`npm run records -- lots` 查看一组原始内容，`npm test` 检查记录编号及引用。
+
+品牌申报 `applications` 带品牌标识、评级轮次与代表样杯。封签记录 `packing` 是收货人见到的实际标签与净重；销售单的 `label` 是约定的标识。投诉的 `seal` 引向实际收货，`confirmed_lot` 仅在人工确认归因后填写。`reported_day` 是实验室更正的收件日，与实际发生日分开。账款仅是买方付款原凭据。

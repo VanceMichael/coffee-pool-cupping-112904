@@ -133,6 +133,13 @@
       "panelist": "y",
       "score": 91,
       "learned_identity": false
+    },
+    {
+      "id": "A9",
+      "sample": "S2",
+      "panelist": "q",
+      "score": 84,
+      "learned_identity": false
     }
   ],
   "loads": [
@@ -171,7 +178,8 @@
       "type": "wrong_alias",
       "sample": "S2",
       "actual": "K3",
-      "day": 3
+      "day": 3,
+      "reported_day": 6
     },
     {
       "id": "E2",
@@ -179,7 +187,9 @@
       "load": "LD1",
       "label": "mark-b",
       "grams": 1200,
-      "day": 5
+      "day": 5,
+      "seal": "T-64",
+      "claimed_cents": 3100
     },
     {
       "id": "E3",
@@ -187,7 +197,10 @@
       "load": "LD3",
       "label": "mark-c",
       "grams": 400,
-      "day": 5
+      "day": 5,
+      "seal": "T-66",
+      "claimed_cents": 950,
+      "confirmed_lot": "K4"
     }
   ],
   "funds": [
@@ -207,6 +220,87 @@
       ],
       "brand_cover": false,
       "limit": 70000
+    }
+  ],
+  "applications": [
+    {
+      "id": "AP1",
+      "mark": "mark-a",
+      "round": "R1",
+      "parts": {
+        "K1": 16000,
+        "K2": 8000
+      },
+      "sample_refs": [
+        "S1",
+        "S2"
+      ],
+      "submitted_day": 1
+    },
+    {
+      "id": "AP2",
+      "mark": "mark-b",
+      "round": "R2",
+      "parts": {
+        "K1": 8000
+      },
+      "sample_refs": [
+        "S3"
+      ],
+      "submitted_day": 2
+    },
+    {
+      "id": "AP3",
+      "mark": "mark-c",
+      "round": "R1",
+      "parts": {
+        "K4": 11000
+      },
+      "sample_refs": [
+        "S4"
+      ],
+      "submitted_day": 1
+    }
+  ],
+  "packing": [
+    {
+      "id": "PK1",
+      "load": "LD1",
+      "observed_label": "mark-b",
+      "weights": {
+        "K1": 16000,
+        "K2": 8000
+      },
+      "seal": "T-64",
+      "received_day": 4
+    },
+    {
+      "id": "PK2",
+      "load": "LD3",
+      "observed_label": "mark-c",
+      "weights": {
+        "K4": 11000
+      },
+      "seal": "T-66",
+      "received_day": 4
+    }
+  ],
+  "receipts": [
+    {
+      "id": "RP1",
+      "load": "LD1",
+      "buyer": "cafe-a",
+      "cents": 52000,
+      "payment_code": "BANK-P1",
+      "day": 2
+    },
+    {
+      "id": "RP2",
+      "load": "LD3",
+      "buyer": "cafe-c",
+      "cents": 26000,
+      "payment_code": "BANK-P2",
+      "day": 2
     }
   ]
 }
